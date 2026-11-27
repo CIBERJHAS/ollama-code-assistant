@@ -22,7 +22,7 @@ curl -fsSL https://ollama.com/install.sh | sh
 ollama pull codellama
 
 # 3. Roda o assistente
-python3 main.py
+python3 assistente.py
 🛠️ Tecnologias
 
     Python
